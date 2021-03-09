@@ -10,3 +10,5 @@
 * OpenClassrooms
     * [Réalisez une application web avec React.js](https://openclassrooms.com/en/courses/4664381) ⭐️
     * [Build Web Apps with React JS](https://openclassrooms.com/en/courses/4286486)
+* PluralSight
+    * [Building Applications with React and Redux in ES6](https://www.pluralsight.com/courses/react-redux-react-router-es6)
