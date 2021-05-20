@@ -1,7 +1,8 @@
 # Resources - React JS
 
 ## Online Courses
-
+* Javascript
+    * [Learn Javascript](https://scrimba.com/learn/learnjavascript) @Scrimba
 * reactjs.org official Site:
     * [React JS Tutorial](https://reactjs.org/tutorial/tutorial.html)
     * [React JS Docs](https://reactjs.org/docs/getting-started.html)
